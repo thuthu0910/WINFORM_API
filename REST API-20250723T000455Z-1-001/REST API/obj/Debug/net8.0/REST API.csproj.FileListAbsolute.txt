@@ -1,0 +1,123 @@
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\appsettings.json
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\REST API.exe
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\REST API.deps.json
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\REST API.runtimeconfig.json
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\REST API.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\REST API.pdb
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.AssemblyInfo.cs
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\staticwebassets\msbuild.REST API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\staticwebassets\msbuild.build.REST API.props
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.REST API.props
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.REST API.props
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\scopedcss\bundle\REST API.styles.css
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\refint\REST API.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.pdb
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\REST API.genruntimeconfig.cache
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\obj\Debug\net8.0\ref\REST API.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\API\REST API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\appsettings.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.staticwebassets.endpoints.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.exe
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.deps.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.runtimeconfig.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Firebase.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Firebase.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Newtonsoft.Json.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.csproj.AssemblyReference.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.AssemblyInfoInputs.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.AssemblyInfo.cs
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.csproj.CoreCompileInputs.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\scopedcss\bundle\REST API.styles.css
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.csproj.Up2Date
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\refint\REST API.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.genruntimeconfig.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\ref\REST API.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\appsettings.Development.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\appsettings.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.staticwebassets.endpoints.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.exe
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.deps.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.runtimeconfig.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\REST API.pdb
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Firebase.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Firebase.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\bin\Debug\net8.0\Newtonsoft.Json.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.csproj.AssemblyReference.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.GeneratedMSBuildEditorConfig.editorconfig
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.AssemblyInfoInputs.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.AssemblyInfo.cs
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.csproj.CoreCompileInputs.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.MvcApplicationPartsAssemblyInfo.cs
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.MvcApplicationPartsAssemblyInfo.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\scopedcss\bundle\REST API.styles.css
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.build.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.development.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.csproj.Up2Date
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\refint\REST API.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.pdb
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\REST API.genruntimeconfig.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\REST API-20250723T000455Z-1-001\REST API\obj\Debug\net8.0\ref\REST API.dll

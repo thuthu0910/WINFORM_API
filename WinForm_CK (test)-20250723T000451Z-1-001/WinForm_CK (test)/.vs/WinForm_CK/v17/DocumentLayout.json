@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|c:\\code\\.net\\.net qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\winform_ck (test)-20250723t000451z-1-001\\winform_ck (test)\\winform_ck\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|c:\\code\\.net\\.net qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\winform_ck (test)-20250723t000451z-1-001\\winform_ck (test)\\winform_ck\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\formtaovitrimoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\formtaovitrimoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\formvitri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\formvitri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\winform_ck\\formungvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151FE212-2C22-4C29-8B02-A317D3DD4941}|WinForm_CK\\WinForm_CK.csproj|solutionrelative:winform_ck\\formungvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrangChu.cs [Design]",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\TrangChu.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\TrangChu.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\TrangChu.cs [Design]",
+              "RelativeToolTip": "WinForm_CK\\TrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:57:05.297Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FirebaseService.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FirebaseService.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\FirebaseService.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FirebaseService.cs",
+              "RelativeToolTip": "WinForm_CK\\FirebaseService.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAQwCAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T10:37:39.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormTaoViTriMoi.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormTaoViTriMoi.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\FormTaoViTriMoi.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormTaoViTriMoi.cs",
+              "RelativeToolTip": "WinForm_CK\\FormTaoViTriMoi.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T10:35:21.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormBaoCao.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormBaoCao.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\FormBaoCao.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormBaoCao.cs",
+              "RelativeToolTip": "WinForm_CK\\FormBaoCao.cs",
+              "ViewState": "AgIAADECAAAAAAAAAAAgwFICAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T10:31:37.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormViTri.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormViTri.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\FormViTri.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormViTri.cs",
+              "RelativeToolTip": "WinForm_CK\\FormViTri.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAYwIcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T10:22:56.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormUngVien.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormUngVien.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\FormUngVien.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormUngVien.cs",
+              "RelativeToolTip": "WinForm_CK\\FormUngVien.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAmwEUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T10:11:48.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\ApiService.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\ApiService.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\ApiService.cs",
+              "RelativeToolTip": "WinForm_CK\\ApiService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T09:56:02.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormDangNhap.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\FormDangNhap.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormDangNhap.cs",
+              "RelativeToolTip": "WinForm_CK\\FormDangNhap.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAjwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T09:27:41.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\FormDangNhap.cs",
+              "ToolTip": "C:\\Users\\\u0110\u1ED7 Nguy\u1EC5n Anh Th\u01B0\\Downloads\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormDangNhap.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\\u0110\u1ED7 Nguy\u1EC5n Anh Th\u01B0\\Downloads\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\FormDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T09:27:39.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DangKy.cs",
+              "DocumentMoniker": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\DangKy.cs",
+              "RelativeDocumentMoniker": "WinForm_CK\\DangKy.cs",
+              "ToolTip": "C:\\CODE\\.NET\\.NET Qu\u1EA3n l\u00FD tuy\u1EC3n d\u1EE5ng\\WinForm_CK (test)-20250723T000451Z-1-001\\WinForm_CK (test)\\WinForm_CK\\DangKy.cs",
+              "RelativeToolTip": "WinForm_CK\\DangKy.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAIAwwD4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T09:27:18.611Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

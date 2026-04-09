@@ -1,0 +1,698 @@
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.FormXetDuyet.resources
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\Firebase.dll
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\LiteDB.dll
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\Firebase.xml
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\LiteDB.xml
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\CODE\DotNet\WinForm_CK\WinForm_CK\obj\Debug\WinForm_CK.exe.config
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.exe.config
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormXetDuyet.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\WinForm_CK (1)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\test\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\test\Sửa 1\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Sửa 2\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 màu\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 3 ui\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe.config
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.resources.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250722T085532Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.Charting.resources.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.resources.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.Charting.resources.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\Thư\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.resources.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.Charting.resources.dll
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormDangNhap.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormDangKy.resources
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\Users\User\Desktop\Cuối kỳ\Sửa\sửa 4 đăng nhập, đăng ký\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe.config
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.xml
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.resources.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.Charting.resources.dll
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormDangNhap.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormDangKy.resources
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\Users\Đỗ Nguyễn Anh Thư\Downloads\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe.config
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.exe
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\WinForm_CK.pdb
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.UI2.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ComponentModel.Annotations.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\BouncyCastle.Cryptography.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\EPPlus.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Firebase.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Guna.Charts.WinForms.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\itextsharp.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\LiteDB.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Options.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\Newtonsoft.Json.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\PdfSharp.Charting.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Buffers.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Memory.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Numerics.Vectors.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Reactive.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\System.ValueTuple.xml
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.resources.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\bin\Debug\de\PdfSharp.Charting.resources.dll
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.AssemblyReference.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe.config
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormBaoCao.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormDangNhap.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormMain.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormTaoViTriMoi.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormThemUngVien.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormUngVien.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormViTri.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.Properties.Resources.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.TrangChu.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.FormDangKy.resources
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.GenerateResource.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.CoreCompileInputs.cache
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.csproj.Up2Date
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.exe
+C:\CODE\.NET\.NET Quản lý tuyển dụng\WinForm_CK (test)-20250723T000451Z-1-001\WinForm_CK (test)\WinForm_CK\obj\Debug\WinForm_CK.pdb
